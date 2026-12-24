@@ -60,6 +60,7 @@
 
 ## 发表论文（<a href="https://dblp.org/pid/185/5154.html">DBLP</a>、<a href="https://www.researchgate.net/profile/Qin-Qibing-2">ResearchGate</a>）  
 \# 指导学生，\* 通讯作者
+ * Hao Sun#, Wencheng Wang, <strong><u>Qibing Qin</u></strong>*, and Lei Huang. Robust Memory-guided Hashing for Cross-modal Retrieval with Noisy Labels. The Fifteenth International Conference on Learning Representations, 2026, 1-34.（CCF-A类会议, 人工智能领域顶级会议）[[PDF]](https://openreview.net/pdf?id=CwnWJy2XZr)
 * Mengjiao Si#, Yadong Huo, <strong><u>Qibing Qin</u></strong>*,Wenfeng Zhang, Lei Huang. Robust Retrospective Hashing for Image Retrieval with Noisy Labels. Proceedings of the AAAI Conference on Artificial Intelligence, 2027. (CCF-A类会议, 人工智能领域顶级学术会议) [[Code]](https://github.com/QinLab-WFU/RRHNL)
 * Mengjiao Si#, Yadong Huo, <strong><u>Qibing Qin</u></strong>*,Wenfeng Zhang, Lei Huang. Deep Uncertainty-aware Hashing via Adaptive Supervision for Image Retrieval with Noisy Labels. Proceedings of the AAAI Conference on Artificial Intelligence, 2027. (CCF-A类会议, 人工智能领域顶级学术会议) [[Code]](https://github.com/QinLab-WFU/DUaH)
 * Meiling Ge, Huihui Zhang, Wenfeng Zhang, <strong><u>Qibing Qin</u></strong>*. GuidedHash: Deep Guided Hashing via Improved Manifold Distillation for Large-scale Image Retrieval. ACM Transactions on Multimedia Computing, Communications, and Applications, 2027. (CCF-B类期刊，多媒体领域权威期刊) [[Code]]( https://github.com/QinLab-WFU/GuidedHash)
